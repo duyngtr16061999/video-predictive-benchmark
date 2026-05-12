@@ -1,0 +1,31 @@
+{
+  "total_samples": 37,
+  "by_split": {
+    "train": 37
+  },
+  "by_difficulty": {
+    "easy": 13,
+    "medium": 13,
+    "hard": 11
+  },
+  "by_taxonomy": {
+    "keep_strong_outcome": 37
+  },
+  "by_outcome_type": {
+    "postcondition_outcome": 37
+  },
+  "by_family": {
+    "unknown": 37
+  },
+  "by_outcome_polarity": {
+    "positive": 37
+  },
+  "quality": {
+    "video_missing": 0,
+    "prefix_invalid": 0,
+    "target_invalid": 3,
+    "needs_review": 3
+  },
+  "unique_videos": 13,
+  "unique_templates": 9
+}

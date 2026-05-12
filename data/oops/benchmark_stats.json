@@ -1,0 +1,32 @@
+{
+  "total_records": 27756,
+  "by_quality_tier": {
+    "no_failure": 8082,
+    "clean_failure": 15274,
+    "ambiguous_failure": 4400
+  },
+  "by_label": {
+    "no_failure": 8082,
+    "failure": 19674
+  },
+  "by_difficulty": {
+    "easy": 8518,
+    "medium": 9310,
+    "hard": 9928
+  },
+  "by_split": {
+    "train": 15689,
+    "val": 12067
+  },
+  "by_target_modality": {
+    "frame": 19674,
+    "frame_set": 19674,
+    "video_segment": 18795
+  },
+  "total_segment_targets": 55997,
+  "total_frame_targets": 59022,
+  "duration_mean_sec": 9.797,
+  "duration_median_sec": 7.975,
+  "stdev_valid_mean_sec": 0.84,
+  "unique_source_videos": 9928
+}

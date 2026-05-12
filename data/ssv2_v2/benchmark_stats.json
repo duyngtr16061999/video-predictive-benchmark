@@ -1,0 +1,42 @@
+{
+  "total_samples": 54861,
+  "by_split": {
+    "train": 47875,
+    "val": 6986
+  },
+  "by_difficulty": {
+    "easy": 19078,
+    "medium": 19077,
+    "hard": 16706
+  },
+  "by_taxonomy": {
+    "keep_strong_outcome": 54861
+  },
+  "by_outcome_type": {
+    "postcondition_outcome": 54861
+  },
+  "by_family": {
+    "unknown": 54861
+  },
+  "by_outcome_polarity": {
+    "positive": 54861
+  },
+  "by_modality": {
+    "frame": 54861,
+    "frame_set": 54861,
+    "segment_short": 39847,
+    "segment_medium": 54602
+  },
+  "frame_set_stats": {
+    "mean_frames": 3.0,
+    "n_with_fst": 54861
+  },
+  "quality": {
+    "video_missing": 0,
+    "prefix_invalid": 1,
+    "target_invalid": 0,
+    "needs_review": 1
+  },
+  "unique_videos": 19078,
+  "unique_templates": 23
+}

@@ -1,0 +1,17 @@
+# Large train JSONLs — use Git LFS or download separately
+data/ssv2_v1/dataset_train.jsonl
+data/ssv2_v2/dataset_train.jsonl
+data/ssv2_v2/predictive_benchmark_train.jsonl
+
+# Extracted video clips and frames (too large for git)
+data/*/cut_clips/
+data/*/frames/
+data/*/preview_frames/
+data/*/preview_segments/
+data/*/review_contactsheets/
+
+# Temp files
+temp/
+*.pyc
+__pycache__/
+.ipynb_checkpoints/
